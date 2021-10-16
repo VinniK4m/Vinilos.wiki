@@ -13,7 +13,7 @@
 #### Seguimiento y Control
 ##### Inception
 * [Backlog](backlog)
-* [Historias de Usuario](historias)
+* [Historias de Usuario](Historias-de-usuario)
 ##### Sprint 1
 * [Reuniones seguimiento](reuniones-seguimientos1)
 * [Historias de usuario](Historias-usuario1)
