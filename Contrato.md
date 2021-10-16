@@ -27,8 +27,8 @@
 
 
 * Para las reuniones de seguimientos se realizará un acta de seguimiento que se alojará en la wiki del proyecto. Para la gestión de las tareas es utilizaran el tablero de Kanban de Github (Evaluando la limitación del burndown chart) 
-* Las reglas de uso del repositorio están en el [Flujo de trabajo] ()
+* Las reglas de uso del repositorio están en el [Flujo de trabajo](Flujo-de-trabajo)
 
  
 
-Como marco de trabajo se usará XP 
+** Como marco de trabajo se usará XP 
