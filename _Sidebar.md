@@ -1,6 +1,7 @@
 #### Visión del Proyecto
 * [Generalidades](Generalidades-de-proyecto)
 * [Contrato](Contrato)
+* [Diseño de UX/UI](Diseño-UX-UI)
 * [Calculo de Velocidad Sprint 1](Calculo-de-velocidad)
 * [Calculo de Velocidad Sprint 2](Calculo-de-velocidadS2)
 * [Calculo de Velocidad Sprint 2](Calculo-de-velocidadS2)
