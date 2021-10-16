@@ -3,7 +3,7 @@
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|MISW4201-202114-Grupo09   |https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo09  |Almacenar la documentación y el código de la aplicación IONIC (Sprint 1)   |
+|VINILOS   |https://github.com/VinniK4m/Vinilos  |Almacenar la documentación y el código de la aplicación Vinilos(Sprint 1)   |
 
   
 ### Ramas
