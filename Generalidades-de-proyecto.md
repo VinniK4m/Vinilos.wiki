@@ -13,15 +13,5 @@ MP3 - ACC - OGG - WAV – WMA
 
 Requerimientos: 
 
-1. Python 3.8 o superior.
-2. Flask Framework 1.1.x: 
-3. Flask SQLAlchemy. 
-4. Flask RESTful
-5. Flask Marshmallow
-6. Celery
-7. Redis o RabbitMQ
-8. Flask JWT Extended
-9. Werkzeug. 
-10. PostgreSQL.
-11. Gunicorn.
-12. Nginx.
+1. Kothlin
+2. Android
