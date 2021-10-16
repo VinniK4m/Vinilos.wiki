@@ -1,8 +1,4 @@
 ## Cálculo de velocidad *Sprint 1*
-#### Documento
-* [SharePoint](https://uniandes-my.sharepoint.com/:x:/g/personal/j_acevedob_uniandes_edu_co/EZf466nm1DBMkr7nq68pkhkBykDFLkFSAe3C3IxeEQYJrQ?e=7o9SVr)
-* [Descargar](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo09/files/7073432/MISW-DA-CalculoVelocidad.xlsx)
-* [Video explicativo](https://user-images.githubusercontent.com/78054065/131271882-dce88456-84bd-4304-94b1-dcc34a0487e8.mp4)
 
 #### Backlog priorizado
 Listado de las Historias de usuario a partir del User Map, se seleccionó las Historia base "Compartir canción, y a este se le asignó un PHU de 5. A partir de esta se le realiza la asignación a las demás historias.
