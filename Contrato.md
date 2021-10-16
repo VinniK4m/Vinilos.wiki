@@ -1,7 +1,7 @@
 ## INTEGRANTES EQUIPO FOURBIDDEN 
  
 
-Cesar Alberto Chembi c.chembi@uniandes.edu.co 
+Cesar Alberto Chembi c.chembi@uniandes.edu.co
 Albeiro Cuadrado Machado a.cuadrado@uniandes.edu.co 
 Giovanni Briceño g.briceno@uniandes.edu.co 
 Juan Camilo Acevedo Bedoya j.acevedob@uniandes.edu.co 
@@ -11,7 +11,7 @@ Juan Camilo Acevedo Bedoya j.acevedob@uniandes.edu.co
 ## ACUERDOS 
 
 Llegaremos puntualmente a las reuniones en las horas acordadas 
-**En caso de presentar inconveniente a la asistencia de las reuniones infórmalas por lo menos con 12 horas de anterioridad por el canal de comunicación seleccionado, que para este caso será slack 
+* En caso de presentar inconveniente a la asistencia de las reuniones infórmalas por lo menos con 12 horas de anterioridad por el canal de comunicación seleccionado, que para este caso será slack 
 Revisar los temas de la semana de forma individual para la reunión del lunes 
 Comunicar con tiempo a los integrantes del equipo las dificultades del proyecto para resolverlos rápidamente 
 Cada integrante procurara entregar sus tareas asignadas con los estándares mínimos de calidad 
