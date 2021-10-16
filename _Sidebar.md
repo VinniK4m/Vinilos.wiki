@@ -16,7 +16,7 @@
 * [Historias de Usuario](Historias-de-usuario)
 ##### Sprint 1
 * [Reuniones seguimiento](reuniones-seguimientos1)
-* [Historias de usuario](Historias-usuario1)
+* [Historias de usuario](Historias-de-usuario-S1)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Retrospectiva](Retrospectiva)
 ##### Sprint 2
