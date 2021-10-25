@@ -16,6 +16,8 @@
 ##### Inception
 * [Backlog](backlog)
 * [Historias de Usuario](Historias-de-usuario)
+* [Reuniones seguimiento](reuniones-seguimientos-inception)
+
 ##### Sprint 1
 * [Reuniones seguimiento](reuniones-seguimientos1)
 * [Historias de usuario](Historias-de-usuario-S1)
