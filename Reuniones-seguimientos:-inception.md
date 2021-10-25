@@ -1,4 +1,4 @@
-## Seguimiento Sprint 1
+## Seguimiento Inception 1
 
 | Fecha| Detalle| Link de la reunión / Acta| 
 |------------------------|--------------|-----------------|
