@@ -2,4 +2,16 @@
 
 El backlog presenta las historias priorizadas y con la asignación de PHU. Adicionalmente se planean las historias para cada una de los sprint. 
  
-![backlog](https://user-images.githubusercontent.com/78054065/137606337-e8c41edc-281e-445b-aeeb-bfa5c9725ee1.png)
+| Prioridad |  Id  |                       Historia                      | PHU | Sprint 1 | Sprint 2 | Sprint 3 |
+|:---------:|:----:|:---------------------------------------------------:|:---:|:--------:|:--------:|:--------:|
+|           |      |                                                     |     |          |          |          |
+|     1     | HU01 | Consultar catálogo de álbumes                       |  5  |     X    |          |          |
+|     2     | HU02 | Consultar la información detallada de un álbum      |  3  |     X    |          |          |
+|     3     | HU03 | Consultar el listado de artistas                    |  3  |          |     X    |          |
+|     4     | HU04 | Consultar la información detallada de un artista    |  2  |          |     X    |          |
+|     5     | HU05 | Consultar listado de coleccionistas                 |  3  |          |     X    |          |
+|     6     | HU06 | Consultar la información detallada de coleccionista |  2  |          |          |     X    |
+|     7     | HU07 | Crear un álbum                                      |  3  |          |          |     X    |
+|     8     | HU08 | Asociar tracks con un álbum                         |  3  |          |          |     X    |
+|           | HU09 | Crear artista (Tentativo)                           |  2  |          |          |          |
+
