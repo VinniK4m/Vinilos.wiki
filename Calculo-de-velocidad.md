@@ -3,6 +3,8 @@
 #### Backlog priorizado
 Listado de las Historias de usuario a partir del User Map, se seleccionó las Historia base "Consultar catálogo de álbumes, y a este se le asignó un PHU de 5. A partir de esta se le realiza la asignación a las demás historias.
 
+El documento utilizado para la realización de la estimación se encuentra en el enlace [calculo_velocidad](https://uniandes-my.sharepoint.com/:x:/g/personal/j_acevedob_uniandes_edu_co/ETAgE6OEGE9Ds2RfmP7OCxcBcRCCBSEuRECbNWjJOUz9hw?e=obWJzG)
+
 
 | Prioridad |  Id  |                       Historia                      | PHU | Sprint 1 | Sprint 2 | Sprint 3 |
 |:---------:|:----:|:---------------------------------------------------:|:---:|:--------:|:--------:|:--------:|
