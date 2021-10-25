@@ -1,6 +1,7 @@
 #### Backlog priorizado
 
-El backlog presenta las historias priorizadas y con la asignación de PHU. Adicionalmente se planean las historias para cada una de los sprint. 
+El backlog presenta las historias priorizadas y con la asignación de PHU. Adicionalmente se planean las historias para cada una de los sprint.
+Como técnica de estimación para los puntos de historias de usuario planning poker, la cual se basa en la serie de fibonnaci
  
 | Prioridad |  Id  |                       Historia                      | PHU | Sprint 1 | Sprint 2 | Sprint 3 |
 |:---------:|:----:|:---------------------------------------------------:|:---:|:--------:|:--------:|:--------:|
