@@ -17,17 +17,18 @@
 * [Backlog](backlog)
 * [Historias de Usuario](Historias-de-usuario)
 * [Reuniones seguimiento](reuniones-seguimientos-inception)
+* [Retrospectiva](Retrospectiva-Inception)
 
 ##### Sprint 1
 * [Reuniones seguimiento](reuniones-seguimientos1)
 * [Historias de usuario](Historias-de-usuario-S1)
 * [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva)
+* [Retrospectiva](Retrospectiva-Strint-1)
 ##### Sprint 2
 * [Reuniones seguimiento](reuniones-seguimientos2)
-* [Historias de usuario](Historias-usuario2)
+* [Historias de usuario](Historias-usuario-S2)
 * [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva2)
+* [Retrospectiva](Retrospectiva-Strint-2)
 ##### Sprint 3
 * [Reuniones seguimiento](reuniones-seguimientos3)
 * [Historias de usuario](Historias-usuario3)
