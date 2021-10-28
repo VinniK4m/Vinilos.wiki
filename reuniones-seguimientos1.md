@@ -2,5 +2,5 @@
 
 | Fecha| Detalle| Link de la reunión / Acta| 
 |------------------------|--------------|-----------------|
-| 25/10/2021 9:00 pm | Seguimiento Lunes | [Ver](acta-25102021) |
+| 25/10/2021 9:00 pm | Seguimiento Lunes | [Ver](https://uniandes-my.sharepoint.com/:v:/r/personal/g_briceno_uniandes_edu_co/Documents/Grabaciones/Reunion%20seguimiento%20Sprint%201%20-%20M%C3%B3viles-20211025_233830-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=N0NSOM) |
 | 28/10/2021 9:00 pm | Seguimiento Jueves| [Ver](acta-28102021) |
