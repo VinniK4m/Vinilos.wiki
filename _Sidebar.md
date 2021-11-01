@@ -24,7 +24,7 @@
 * [Historias de usuario](Historias-de-usuario-S1)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura)
-* [Plan de pruebas](Plan-pruebas-S1)
+* [Estrategia de pruebas](Plan-pruebas-S1)
 * [Retrospectiva](Retrospectiva-Strint-1)
 ##### Sprint 2
 * [Reuniones seguimiento](reuniones-seguimientos2)
