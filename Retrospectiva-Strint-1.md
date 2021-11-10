@@ -8,7 +8,7 @@ Video retrospectiva
 
 
 
-#### [Ver video Onedrive](https://uniandes-my.sharepoint.com/personal/g_briceno_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fg%5Fbriceno%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FReunion%20seguimiento%20Sprint%201%20%2D%20M%C3%B3viles%2D20211025%5F233830%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&parent=%2Fpersonal%2Fg%5Fbriceno%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones)
+#### [Ver video Onedrive](https://uniandes.sharepoint.com/:v:/s/4bidden/Ec12pRIFYQ9MqHN299aY0VQBuImWVA45nCBNUrtwTcFuxQ?e=pQm19j)
 
 
 
