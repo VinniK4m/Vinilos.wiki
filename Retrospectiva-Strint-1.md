@@ -12,4 +12,4 @@ Video retrospectiva
 
 
 
-![Retrospectiva_inception-moviles (1)](https://user-images.githubusercontent.com/10161576/139612055-7b645986-db6f-44c0-82af-adb4407cebb0.jpg)
+#### Documento de la retrospectiva en formato pdf [Ver](https://github.com/VinniK4m/Vinilos/files/7513608/Retrospectiva_spring1-moviles.pdf)
