@@ -6,3 +6,5 @@
 | 10/11/2021 10:00 pm | Seguimiento Jueves| [Ver](#) | 
 | 15/11/2021 10:00 pm | Seguimiento Lunes|[Ver](#)| 
 | 17/11/2021 9:00 pm | Seguimiento Jueves| [Ver](#) |
+
+Tablero de Tareas [Ver https://app.zenhub.com ](https://app.zenhub.com/workspaces/ingenieria-software-movil-616b5842df6c580016714b11/board?repos=417866778&search=hu01)
