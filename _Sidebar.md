@@ -30,6 +30,7 @@
 * [Reuniones seguimiento](reuniones-seguimientos2)
 * [Historias de usuario](Historias-usuario-S2)
 * [Flujo de trabajo](Flujo-de-trabajo)
+* [Diseño de arquitectura](Diseño-Arquitectura_S2)
 * [Retrospectiva](Retrospectiva-Strint-2)
 ##### Sprint 3
 * [Reuniones seguimiento](reuniones-seguimientos3)
