@@ -1,10 +1,10 @@
 # Pruebas sprint 2
 ## Documento Estrategia de pruebas 
 
-- El documento de la estrategia de pruebas se puede [Ver aquí](https://github.com/VinniK4m/Vinilos/files/7450534/Estrategia.de.pruebas.vinilos.version.02.docx)
+- El documento de la estrategia de pruebas se puede [Ver aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_acevedob_uniandes_edu_co/EQHrNSGgWDNCg5QQFy7l45EBZmjS3j1mBRja413CH5IVhg?e=xVt6cP)
 
 - El documento con el listado de pruebas se ver dando clic en
-[Inventario Pruebas Manuales.xlsx](https://github.com/VinniK4m/Vinilos/files/7493849/Inventario.Pruebas.Manuales.xlsx)
+[Inventario Pruebas Manuales.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/j_acevedob_uniandes_edu_co/EcFDxxL0Gf1BpLT114cL1jEB5pR_Y4nxznsev9YJUijI9w?e=SYoH7e)
 
 ## Ejecuciones 
 - Configuración y ejecución de las pruebas Espresso [ver video](https://www.dropbox.com/s/wqecha7xvzhm2p1/PruebasHU.mp4?dl=0)
