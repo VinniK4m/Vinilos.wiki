@@ -27,6 +27,7 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura)
 * [Estrategia de pruebas](Plan-pruebas-S1)
+* [Burndown chart](burn-sprint1)
 * [Retrospectiva](Retrospectiva-Strint-1)
 ##### Inception
 * [Backlog](backlog)
