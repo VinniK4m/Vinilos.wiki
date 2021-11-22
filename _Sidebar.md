@@ -19,6 +19,7 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura_S2)
 * [Perfilamiento y pruebas de la aplicación](test-aplicacion)
+* [Burndown chart](burn-sprint2)
 * [Retrospectiva](Retrospectiva-Strint-2)
 ##### Sprint 1
 * [Reuniones seguimiento](reuniones-seguimientos1)
