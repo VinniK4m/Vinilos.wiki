@@ -1,3 +1,6 @@
+#### NOTA: En este ejercicio se realizó la reflexión de la estimación de la iteración 1
+
+
 #### Retrospectiva 
 Fecha: 8/10/2021
 
