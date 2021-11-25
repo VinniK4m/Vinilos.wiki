@@ -13,6 +13,11 @@
 
 -----------
 #### Seguimiento y Control
+##### Sprint 3
+* [Reuniones seguimiento](reuniones-seguimientos3)
+* [Historias de usuario](Historias-usuario3)
+* [Flujo de trabajo](Flujo-de-trabajo)
+* [Retrospectiva](Retrospectiva3)
 ##### Sprint 2
 * [Reuniones seguimiento](reuniones-seguimientos2)
 * [Historias de usuario](Historias-usuario-S2)
@@ -35,10 +40,6 @@
 * [Reuniones seguimiento](reuniones-seguimientos-inception)
 * [Retrospectiva](Retrospectiva-Inception)
 
-##### Sprint 3
-* [Reuniones seguimiento](reuniones-seguimientos3)
-* [Historias de usuario](Historias-usuario3)
-* [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva3)
+
 -----------
 
