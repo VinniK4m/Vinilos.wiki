@@ -2,7 +2,7 @@
 
 | Fecha| Detalle| Link de la reunión / Acta| 
 |------------------------|--------------|-----------------|
-| 22/11/2021 10:00 pm | Seguimiento Lunes| [Ver](acta-1512021)| 
+| 22/11/2021 10:00 pm | Seguimiento Lunes| [Ver](https://uniandes.sharepoint.com/:v:/s/4bidden/EXLipG_NJnRIlZq5Ei06xDwBut5kSe1cgHkPagcV5l2WXg?e=6TEUqD)| 
 | 24/11/2021 10:00 pm | Seguimiento Jueves| [Ver](acta-18112021) | 
 | 29/11/2021 10:00 pm | Seguimiento Lunes|[Ver](acta-22112021)| 
 | 1/12/2021 9:00 pm | Seguimiento Jueves| [Ver](acta-25112021) |
