@@ -20,7 +20,7 @@ El documento utilizado para la realización de la estimación se encuentra en el
 |     6     | HU06 | Consultar la información detallada de coleccionista |  2  |          |          |     X    |
 |     7     | HU07 | Crear un álbum                                      |  3  |          |          |     X    |
 |     8     | HU08 | Asociar tracks con un álbum                         |  3  |          |          |     X    |
-|           | HU09 | Crear artista (Tentativo)                           |  2  |          |          |          |
+
 
 
 ### Historia Base
