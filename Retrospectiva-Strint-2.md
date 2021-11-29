@@ -4,7 +4,7 @@
 #### Retrospectiva 
 Fecha: 22/11/2021
 
-Nuevamente se utilizó la Herramienta MIRO y se tiene el documento [Click para ver](https://miro.com/app/board/o9J_lkuTrCU=/)
+Nuevamente se utilizó la Herramienta MIRO y se tiene el documento [Click para ver](https://miro.com/app/board/o9J_lhIX7dE=/)
 
 ### LINK VIDEO:
 Video retrospectiva 
