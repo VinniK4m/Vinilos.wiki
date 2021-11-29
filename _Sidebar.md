@@ -18,7 +18,7 @@
 * [Historias de usuario](Historias-usuario3)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura_S3)
-* [Retrospectiva](Retrospectiva3)
+
 ##### Sprint 2
 * [Reuniones seguimiento](reuniones-seguimientos2)
 * [Historias de usuario](Historias-usuario-S2)
