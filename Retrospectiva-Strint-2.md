@@ -1,8 +1,8 @@
-#### NOTA: En este ejercicio se realizó la reflexión de la estimación de la iteración 1
+#### NOTA: En este ejercicio se realizó la reflexión de la estimación de la iteración 2
 
 
 #### Retrospectiva 
-Fecha: 8/10/2021
+Fecha: 22/11/2021
 
 Nuevamente se utilizó la Herramienta MIRO y se tiene el documento [Click para ver](https://miro.com/app/board/o9J_lkuTrCU=/)
 
