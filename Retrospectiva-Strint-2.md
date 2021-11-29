@@ -15,4 +15,4 @@ Video retrospectiva
 
 
 
-#### Documento de la retrospectiva en formato pdf [Ver](https://github.com/VinniK4m/Vinilos/files/7513608/Retrospectiva_spring1-moviles.pdf)
+#### Documento de la retrospectiva en formato pdf [Ver]((https://github.com/VinniK4m/Vinilos/files/7614749/Retrospectiva_spring2-moviles.pdf))
