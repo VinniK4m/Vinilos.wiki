@@ -18,6 +18,8 @@
 * [Historias de usuario](Historias-usuario3)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura_S3)
+* [Accesibilidad](Accesibilidad)
+
 
 ##### Sprint 2
 * [Reuniones seguimiento](reuniones-seguimientos2)
