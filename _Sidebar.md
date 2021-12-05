@@ -22,6 +22,7 @@
 * [Reporte Buenas Prácticas](Buenas-Prácticas)
 * [Reporte Perfilamiento](Perfilamiento)
 * [Reporte Accesibilidad](Accesibilidad)
+* [Reporte Pruebas Manuales y Automatizadas](pruebas-manuales-auto)
 
 
 
