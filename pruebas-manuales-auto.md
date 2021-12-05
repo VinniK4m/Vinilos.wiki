@@ -27,3 +27,10 @@ Para el caso de pruebas en dispositivos físicos se utilizaron los siguientes eq
 
 ## VIDEO CON PRUEBAS
 En el siguiente enlace se muestra las pruebas realizadas [Video pruebas](https://uniandes.sharepoint.com/:v:/s/4bidden/EY9K4WY4mUxLmd63yW1C7DABPnuLFcYkw4wNkabL-YzmHA?e=wLhl6B)
+
+## DOCUMENTACIÓN DE PRUEBAS
+En los siguientes enlaces se encuentra la documentación de las pruebas
+
+Inventario de pruebas manuales [Pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/j_acevedob_uniandes_edu_co/EeHVvDL3lC5Mu5ggtz0qToMB4ich-pvTTJo3LYWt4CCBnA?e=YB23ep)
+
+Estrategia de pruebas [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_acevedob_uniandes_edu_co/ETsFw1rJi_dOjS9gh_UuQEUBKjyHy1_l5ao-Y9RPwIeHpA?e=QL7Rsn)
