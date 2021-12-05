@@ -18,7 +18,11 @@
 * [Historias de usuario](Historias-usuario3)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Diseño de arquitectura](Diseño-Arquitectura_S3)
+* [Reporte Micro-optimizaciones](Micro-optimizaciones)
+* [Reporte Buenas Prácticas](Buenas-Prácticas)
+* [Reporte Perfilamiento](Perfilamiento)
 * [Reporte Accesibilidad](Accesibilidad)
+
 
 
 ##### Sprint 2
