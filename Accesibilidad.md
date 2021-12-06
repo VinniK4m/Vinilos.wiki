@@ -16,4 +16,4 @@ Ver video [click](https://uniandes.sharepoint.com/:v:/s/4bidden/EYk7WkmqOeBBo4O_
 * Los títulos de los componentes contraste
 * Las imágenes contraste, estas son los cover no se pueden ajustar. 
 
-Como solución se genera el Brach [dd](dd) para realizar los ajustes a las sugerencias recibidas. Se verán los resultados en la aplicación final. 
+Como solución se genera el Brach [https://github.com/VinniK4m/Vinilos/tree/feature/Accesibilidad](https://github.com/VinniK4m/Vinilos/tree/feature/Accesibilidad) para realizar los ajustes a las sugerencias recibidas. Se verán los resultados en la aplicación final. 
