@@ -23,7 +23,7 @@
 * [Reporte Perfilamiento](Perfilamiento)
 * [Reporte Accesibilidad](Accesibilidad)
 * [Reporte Pruebas Manuales y Automatizadas](pruebas-manuales-auto)
-* * [Burndown chart](burn-sprint3)
+* [Burndown chart](burn-sprint3)
 
 
 
