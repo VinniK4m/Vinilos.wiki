@@ -1,5 +1,7 @@
 ## Cálculo de velocidad *Sprint 3*
 
+![image (2)](https://user-images.githubusercontent.com/10161576/144775923-86c3dc83-74b5-4226-9b2d-0739a2f8fc1c.png)
+
 Para el Sprint 3, se conserva los puntos de historia de usuario del Sprint 1. La velocidad del equipo se mantiene en el Sprint 3 con los mismos valores del anterior
 
 
